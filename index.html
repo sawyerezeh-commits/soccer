@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOOTBALL CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <header class="nav">
+      <a class="brand" href="#" aria-label="Football Club home">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-ball"></span>
+        </span>
+        <span>FOOTBALL CLUB</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="active" href="#">HOME</a>
+        <a href="#matches">MATCHES</a>
+        <a href="#news">NEWS</a>
+        <a href="#club">THE CLUB</a>
+      </nav>
+      <a class="tickets" href="#tickets">TICKETS <span>↗</span></a>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> SEASON 2026 / 27</p>
+        <h1 id="hero-title">ONE CLUB.<br><em>ONE PASSION.</em></h1>
+        <p class="intro">Built from the stands, powered by the city. This is football at its purest.</p>
+        <a class="primary-button" href="#matches">UPCOMING MATCHES <span>→</span></a>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="stadium">
+          <div class="stadium-lights light-left"></div>
+          <div class="stadium-lights light-right"></div>
+          <div class="stadium-ring"></div>
+          <div class="pitch">
+            <div class="pitch-line center-line"></div>
+            <div class="pitch-circle"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="match-card" id="matches">
+        <div class="match-meta">
+          <span>NEXT MATCH</span>
+          <strong>WED 24 SEP</strong>
+        </div>
+        <div class="teams">
+          <div class="team">
+            <div class="crest crest-home">FC</div>
+            <span>FC UNITED</span>
+          </div>
+          <div class="versus">
+            <small>20:45</small>
+            <b>VS</b>
+          </div>
+          <div class="team">
+            <div class="crest crest-away">RA</div>
+            <span>RIVERSIDE</span>
+          </div>
+        </div>
+        <div class="match-footer">
+          <span>HOME · CITY ARENA</span>
+          <a href="#tickets">GET TICKET</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="ticker" id="news" aria-label="Club news">
+      <div class="ticker-label">LATEST</div>
+      <p><span>15 SEP</span> Squad announcement for the derby</p>
+      <p><span>12 SEP</span> Academy wins under-21 cup</p>
+      <a href="#" aria-label="View all news">ALL NEWS <b>→</b></a>
+    </section>
+  </main>
+
+  <script>
+    const menuButton = document.querySelector('.menu-button');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuButton.addEventListener('click', () => {
+      const open = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open', !open);
+    });
+  </script>
+</body>
+</html>
